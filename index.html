@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Pooja ❤️</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+            height: 100vh;
+            overflow: hidden;
+            margin: 0;
+        }
+
+        h1 {
+            margin-top: 120px;
+            color: #d6004c;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        #yesBtn {
+            background: green;
+            color: white;
+        }
+
+        #noBtn {
+            background: red;
+            color: white;
+            position: absolute;
+        }
+
+        #message {
+            margin-top: 30px;
+            font-size: 28px;
+            color: #d6004c;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h1>❤️ Pooja, Will You Be My Partner? ❤️</h1>
+<p>You make my life brighter every day. 🌹</p>
+
+<button id="yesBtn" onclick="yesAnswer()">Yes ❤️</button>
+<button id="noBtn">No 😢</button>
+
+<div id="message"></div>
+
+<script>
+function yesAnswer() {
+    document.getElementById("message").innerHTML =
+    "😊 Pooja, smile please! 💖 I love you Vakuu! 😘💋 Timilai dherai maya garchu! ❤️🌹🥰💕";
+}
+
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", () => {
+    const x = Math.random() * (window.innerWidth - 120);
+    const y = Math.random() * (window.innerHeight - 60);
+
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
